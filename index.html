@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pushprajsinh Gohil — IT Specialist & Builder</title>
+    <meta name="description" content="Portfolio of Pushprajsinh Gohil - IT Support Specialist, AI Enthusiast, and SAP Back Office Executive. Explorer of agentic workflows and database systems.">
+    <link rel="stylesheet" href="styles.css?v=1.7">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Blobs -->
+    <div class="ambient-glow-blob" id="blob-1"></div>
+    <div class="ambient-glow-blob" id="blob-2"></div>
+    <div class="ambient-glow-blob" id="blob-3"></div>
+
+    <!-- Custom Cursor elements -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Navigation Header -->
+    <header id="site-header">
+        <div class="container">
+            <a href="#" class="logo-monogram" id="header-logo">
+                P
+            </a>
+            
+            <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <ul class="nav-menu" id="navigation-menu">
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#internships" class="nav-link">Internships</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="header-social-item">
+                    <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="header-social-link" title="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </a>
+                </li>
+                <li class="header-social-item">
+                    <a href="https://linkedin.com/in/pushprajsinh-gohil-142478345" target="_blank" rel="noopener noreferrer" class="header-social-link" title="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left: Avatar Column -->
+                    <div class="hero-avatar-col" id="avatar-container">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-glow"></div>
+                            <img src="assets/avatar.png" alt="Pushprajsinh Gohil Profile Avatar" class="avatar-img">
+                            
+                            <!-- Greeting arrow indicator -->
+                            <div class="hero-greeting-arrow">
+                                <span class="greeting-text">Hello! I Am <span>Pushpraj</span></span>
+                                <svg viewBox="0 0 50 30" fill="none" class="handdrawn-arrow-svg" stroke="currentColor" stroke-width="2">
+                                    <path d="M10,5 Q25,25 40,10 M40,10 L30,8 M40,10 L38,20" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info Details -->
+                    <div class="hero-info-col" id="info-container">
+                        <span class="hero-small-tag">IT Support & AI Specialist</span>
+                        <h1 class="hero-headline">
+                            Building intelligent systems<br>
+                            & automations with <span class="circle-loop-word" id="loop-word">data<svg class="circle-loop-svg" viewBox="0 0 120 40" preserveAspectRatio="none"><path d="M 5,20 C 15,5 105,5 115,20 C 105,35 15,35 5,20" fill="none" /></svg></span>
+                        </h1>
+                        <div class="typewriter-wrapper">
+                            I'm a <span class="typewriter-role" id="typewriter-target"></span><span class="typewriter-cursor">|</span>
+                        </div>
+                        <p class="hero-desc">
+                            IT professional with hands-on experience in SAP ERP operations, cloud diagnostics, and digital graphics. Currently studying IT systems at GP Kheda, focusing on network security, Python script triage, and Vertex AI workflows.
+                        </p>
+                        <div class="hero-buttons-container">
+                            <div class="hero-buttons">
+                                <a href="#contact" class="hero-btn-primary">Get In Touch</a>
+                                <a href="#projects" class="hero-btn-secondary">View Work</a>
+                            </div>
+                            <div class="hero-social-links">
+                                <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="hero-social-icon" title="GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                                <a href="https://linkedin.com/in/pushprajsinh-gohil-142478345" target="_blank" rel="noopener noreferrer" class="hero-social-icon" title="LinkedIn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                
+                <div class="skills-grid" id="skills-grid-container">
+                    <!-- Category 1: IT Support -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="headphones"></i>
+                            <h3>IT Support</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Query Resolution</span>
+                            <span class="skill-pill">Ticketing Support</span>
+                            <span class="skill-pill">Phone/Email/Chat Support</span>
+                            <span class="skill-pill">Troubleshooting</span>
+                            <span class="skill-pill">Documentation</span>
+                        </div>
+                    </div>
+                    <!-- Category 2: AI & Data Science -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="brain-circuit"></i>
+                            <h3>AI & Data Science</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Generative AI</span>
+                            <span class="skill-pill">AI Agents</span>
+                            <span class="skill-pill">Agentic Systems</span>
+                            <span class="skill-pill">Data Science Fundamentals</span>
+                            <span class="skill-pill">LLMs</span>
+                            <span class="skill-pill">Prompt Engineering</span>
+                        </div>
+                    </div>
+                    <!-- Category 3: Cloud Platforms -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="cloud"></i>
+                            <h3>Cloud Platforms</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Google Cloud (Vertex AI)</span>
+                            <span class="skill-pill">Gemini API</span>
+                            <span class="skill-pill">BigQuery ML</span>
+                            <span class="skill-pill">AWS Data Center Tech</span>
+                            <span class="skill-pill">Cloud Infrastructure</span>
+                        </div>
+                    </div>
+                    <!-- Category 4: Web Dev -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="globe"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">HTML5</span>
+                            <span class="skill-pill">CSS3</span>
+                            <span class="skill-pill">Bootstrap</span>
+                            <span class="skill-pill">PHP</span>
+                            <span class="skill-pill">MySQL</span>
+                            <span class="skill-pill">Responsive Design</span>
+                        </div>
+                    </div>
+                    <!-- Category 5: Programming -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="terminal"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">C Programming</span>
+                            <span class="skill-pill">Data Structures</span>
+                        </div>
+                    </div>
+                    <!-- Category 6: Cyber Security -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="shield-alert"></i>
+                            <h3>Cyber Security</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Security Fundamentals</span>
+                            <span class="skill-pill">Ethical Hacking Basics</span>
+                            <span class="skill-pill">Digital Forensics</span>
+                            <span class="skill-pill">Network Security</span>
+                            <span class="skill-pill">Kali Linux</span>
+                        </div>
+                    </div>
+                    <!-- Category 7: Design & Content -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="palette"></i>
+                            <h3>Design & Content</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Canva Design</span>
+                            <span class="skill-pill">Social Media Content</span>
+                            <span class="skill-pill">Visual Communication</span>
+                            <span class="skill-pill">Digital & Print Design</span>
+                        </div>
+                    </div>
+                    <!-- Category 8: Back Office & Data -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="file-spreadsheet"></i>
+                            <h3>Back Office & Data</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Data Entry</span>
+                            <span class="skill-pill">MS Excel</span>
+                            <span class="skill-pill">MS Office Suite</span>
+                            <span class="skill-pill">SAP ERP</span>
+                            <span class="skill-pill">Master Data Management</span>
+                        </div>
+                    </div>
+                    <!-- Category 9: Languages -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="languages"></i>
+                            <h3>Communication</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">English (Professional)</span>
+                            <span class="skill-pill">Hindi (Native)</span>
+                            <span class="skill-pill">Gujarati (Native)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preserved Tech Stack Connections and Orbit -->
+                <div class="orbit-container-wrapper" style="margin-top: 6rem;">
+                    <p class="statement-text" id="statement-trigger">
+                        I am dedicated to building robust <span>IT infrastructure</span> and <span>intelligent workflows</span> that connect business needs with modern technology.
+                    </p>
+
+                    <div class="orbit-container" id="orbit-trigger">
+                        <!-- Tech Stack Icons Row Above sphere -->
+                        <div class="tech-branch-container">
+                            <div class="tech-icons-row" id="tech-row">
+                                <div class="tech-icon-item" title="HTML5"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="width: 20px; height: 20px;"><path d="M3 2l1.6 17.8L12 22l7.4-2.2L21 2H3zm13.6 6H8.4l.2 2h7.8l-.6 6.4-3.8 1.1-3.8-1.1-.3-2.8H8l.4 4.8 3.6 1 3.6-1 .5-5.2H8.8L8.6 10h8.2l-.2-2z"/></svg></div>
+                                <div class="tech-icon-item" title="CSS3"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="width: 20px; height: 20px;"><path d="M3 2l1.6 17.8L12 22l7.4-2.2L21 2H3zm13.4 5.5l-.2 2H8.5l.2 2h7.5l-.6 6.4-3.6 1-3.6-1-.2-2.4H10l.1 1.2 1.9.5 1.9-.5.3-3.2H8.9L8.5 7.5h8.3z"/></svg></div>
+                                <div class="tech-icon-item" title="JavaScript"><i data-lucide="file-code"></i></div>
+                                <div class="tech-icon-item" title="Python"><i data-lucide="terminal"></i></div>
+                                <div class="tech-icon-item" title="SAP"><i data-lucide="layers"></i></div>
+                                <div class="tech-icon-item" title="Figma"><i data-lucide="palette"></i></div>
+                                <div class="tech-icon-item" title="Git"><i data-lucide="git-branch"></i></div>
+                                <div class="tech-icon-item" title="Linux"><i data-lucide="hard-drive"></i></div>
+                            </div>
+                        </div>
+
+                        <!-- SVG curves representing wires connecting center to icons -->
+                        <svg class="svg-wires-overlay" viewBox="0 0 600 180">
+                            <path class="svg-wire" d="M 300,180 C 300,130 115,130 115,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 180,130 180,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 245,130 245,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 310,130 310,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 375,130 375,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 440,130 440,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 505,130 505,60" />
+                            <path class="svg-wire" d="M 300,180 C 300,130 570,130 570,60" />
+
+                            <path class="svg-wire-signal" d="M 300,180 C 300,130 115,130 115,60" />
+                            <path class="svg-wire-signal" d="M 300,180 C 300,130 245,130 245,60" />
+                            <path class="svg-wire-signal" d="M 300,180 C 300,130 375,130 375,60" />
+                            <path class="svg-wire-signal" d="M 300,180 C 300,130 505,130 505,60" />
+                        </svg>
+
+                        <!-- Static Ellipse Paths -->
+                        <div class="orbit-static-ring static-ring-1"></div>
+                        <div class="orbit-static-ring static-ring-2"></div>
+                        <div class="orbit-static-ring static-ring-3"></div>
+
+                        <!-- Orbiting Planet Icons (Dynamic position in JS) -->
+                        <a href="https://linkedin.com/in/pushprajsinh-gohil-142478345" target="_blank" rel="noopener noreferrer" class="orbit-planet" data-rx="170" data-ry="45" data-speed="1.2" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="orbit-planet" data-rx="280" data-ry="75" data-speed="0.8" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="mailto:gpushpraj487@gmail.com" class="orbit-planet" data-rx="390" data-ry="105" data-speed="0.5" title="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                        <a href="#contact" class="orbit-planet" data-rx="170" data-ry="45" data-speed="1.2" title="Contact Form">
+                            <i data-lucide="terminal"></i>
+                        </a>
+
+                        <!-- Center Sphere logo -->
+                        <div class="orbit-center-sphere">
+                            P
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section id="internships" class="section">
+            <div class="container">
+                <h2 class="section-title">Internships</h2>
+                <div class="internships-stack">
+                    <!-- GTU Summer Internship -->
+                    <div class="experience-card" id="card-internship-gtu">
+                        <div class="card-icon-container">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Gujarat Technological University</h3>
+                            <span class="card-subtitle">SBTP 2026 Intern — AI, Data Science & Agentic Systems</span>
+                            <span class="card-date">2026 (1 Month)</span>
+                            <p class="card-desc">Completed GTU's Summer Benefit Training Program (SBTP) 2026 'From User to Builder: AI, Data Science & Agentic Systems'. Programmed GenAI workflows and autonomous AI agents.</p>
+                            <button class="btn-card" id="btn-details-internship" data-exp="internship_gtu">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="experience-grid-restructured">
+                    <!-- Experience 1: Baroda Dairy -->
+                    <div class="experience-card" id="card-dairy">
+                        <div class="card-icon-container">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Baroda Dairy</h3>
+                            <span class="card-subtitle">SAP Back Office Apprentice</span>
+                            <span class="card-date">Sept 2023 - Sept 2024 (1 yr 1 mo)</span>
+                            <p class="card-desc">Operated SAP ERP systems, generated reports, updated transaction databases, performed hardware diagnostics, and triaged client technical issues under IT team supervision.</p>
+                            <button class="btn-card" id="btn-details-dairy" data-exp="dairy">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2: Content Creator & Analytics Assistant -->
+                    <div class="experience-card" id="card-creator">
+                        <div class="card-icon-container">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Freelance Designer</h3>
+                            <span class="card-subtitle">Content Creator & Analytics Assistant</span>
+                            <span class="card-date">6 Months (Remote)</span>
+                            <p class="card-desc">Designed visuals, branding elements, and promotional materials using Canva, tracked page reach analytics, and managed multiple digital campaigns under tight deadlines.</p>
+                            <button class="btn-card" id="btn-details-creator" data-exp="creator">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-grid">
+                    <!-- GP Kheda -->
+                    <div class="experience-card" id="card-gp">
+                        <div class="card-icon-container">
+                            <i data-lucide="book-open"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">GP Kheda</h3>
+                            <span class="card-subtitle">Diploma, Information Technology</span>
+                            <span class="card-date">Jan 2024 - Present</span>
+                            <p class="card-desc">Studying networking protocols (TCP/IP), database management (SQL), application development, cyber security fundamentals, and local lab system configurations.</p>
+                            <button class="btn-card" id="btn-details-gp" data-exp="gp">Details</button>
+                        </div>
+                    </div>
+
+                    <!-- ITI Tarsali -->
+                    <div class="experience-card" id="card-copa">
+                        <div class="card-icon-container">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">ITI Tarsali</h3>
+                            <span class="card-subtitle">COPA Course (Computer Operator)</span>
+                            <span class="card-date">Jan 2022 - Jan 2023</span>
+                            <p class="card-desc">Completed COPA operator certification with top marks. Gained technical training in dual-booting OS installations, local database setups, and basic programming logic.</p>
+                            <button class="btn-card" id="btn-details-copa" data-exp="copa">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Credentials Section -->
+        <section id="certifications" class="section">
+            <div class="container">
+                <h2 class="section-title">Certifications & Credentials</h2>
+                <div class="certifications-list-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="award"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Artificial Intelligence Fundamentals</h4>
+                            <span class="cert-issuer">IBM</span>
+                        </div>
+                        <span class="cert-date-tag">2025</span>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="award"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Google GenAI Academy</h4>
+                            <span class="cert-issuer">Google</span>
+                        </div>
+                        <span class="cert-date-tag">2025</span>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="cloud"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Prompt Design in Vertex AI</h4>
+                            <span class="cert-issuer">Google Cloud (Skills Boost)</span>
+                        </div>
+                        <span class="cert-date-tag">2024</span>
+                    </div>
+                    <!-- Cert 4 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="cloud"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Generative AI with Vertex AI Gemini API</h4>
+                            <span class="cert-issuer">Google Cloud (Skills Boost)</span>
+                        </div>
+                        <span class="cert-date-tag">2024</span>
+                    </div>
+                    <!-- Cert 5 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="cloud"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Create ML Models with BigQuery ML</h4>
+                            <span class="cert-issuer">Google Cloud (Skills Boost)</span>
+                        </div>
+                        <span class="cert-date-tag">2024</span>
+                    </div>
+                    <!-- Cert 6 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="cloud"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Inspect Rich Documents with Gemini Multimodality & Multimodal RAG</h4>
+                            <span class="cert-issuer">Google Cloud (Skills Boost)</span>
+                        </div>
+                        <span class="cert-date-tag">2024</span>
+                    </div>
+                    <!-- Cert 7 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="server"></i></div>
+                        <div class="cert-row-details">
+                            <h4>AWS Academy Graduate – Data Center Technician</h4>
+                            <span class="cert-issuer">Amazon Web Services</span>
+                        </div>
+                        <span class="cert-date-tag">2024</span>
+                    </div>
+                    <!-- Cert 8 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="graduation-cap"></i></div>
+                        <div class="cert-row-details">
+                            <h4>From User to Builder — AI, Data Science & Agentic Systems</h4>
+                            <span class="cert-issuer">GTU SBTP 2026</span>
+                        </div>
+                        <span class="cert-date-tag">2026</span>
+                    </div>
+                    <!-- Cert 9 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="graduation-cap"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Artificial Intelligence Fundamentals (Credential)</h4>
+                            <span class="cert-issuer">GTU SBTP 2026</span>
+                        </div>
+                        <span class="cert-date-tag">2026</span>
+                    </div>
+                    <!-- Cert 10 -->
+                    <div class="cert-item-row">
+                        <div class="cert-badge-logo"><i data-lucide="graduation-cap"></i></div>
+                        <div class="cert-row-details">
+                            <h4>Unleashing the Power of AI Agents</h4>
+                            <span class="cert-issuer">GTU SBTP 2026</span>
+                        </div>
+                        <span class="cert-date-tag">2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title" id="projects-heading" style="margin-bottom: 2rem;">Featured Projects</h2>
+                
+                <!-- Category Filters -->
+                <div class="project-filters" id="project-filters-container">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai-auto" id="filter-ai-auto">AI & Automation</button>
+                    <button class="filter-btn" data-filter="web-frontend" id="filter-web-frontend">Frontend Web</button>
+                </div>
+
+                <div class="project-stack" id="project-grid-container">
+                    <!-- Project 1: Hyperdrive Garage -->
+                    <div class="project-item" id="project-hyperdrive" data-category="web-frontend">
+                        <div class="project-info-side">
+                            <span class="project-tag">Featured Project</span>
+                            <h3 class="project-title">Hyperdrive Garage</h3>
+                            <div class="project-desc-card">
+                                A high-end responsive vehicle showroom website. Features custom CSS grid integrations, elegant glassmorphic portfolio panels, responsive cards, and dynamic scroll animations that bring the premium design to life.
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="View Project on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                                <a href="https://hyperdrive-garage.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="Open Live Demo"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-mockup-side">
+                            <div class="laptop-frame">
+                                <img src="assets/hyperdrive-garage.png" alt="Hyperdrive Garage Project Mockup" class="laptop-screen-content">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Nexus Agentic Pipeline -->
+                    <div class="project-item reverse" id="project-nexus" data-category="ai-auto">
+                        <div class="project-mockup-side">
+                            <div class="laptop-frame">
+                                <img src="assets/nexus-agents.png" alt="Nexus Agentic Pipeline Mockup" class="laptop-screen-content">
+                            </div>
+                        </div>
+                        <div class="project-info-side">
+                            <span class="project-tag">Featured Project</span>
+                            <h3 class="project-title">Nexus Pipeline</h3>
+                            <div class="project-desc-card">
+                                A multi-agent scripts coordinator built to automate server log diagnostics and ticket parsing. Programmatically orchestrates LangChain agent nodes, processes RAG prompts, and compiles databases.
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="View Project on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Sentinel Log Analyzer -->
+                    <div class="project-item" id="project-sentinel" data-category="ai-auto">
+                        <div class="project-info-side">
+                            <span class="project-tag">System Utility</span>
+                            <h3 class="project-title">Sentinel Analyzer</h3>
+                            <div class="project-desc-card">
+                                A Python-based database diagnostics assistant that scans daily transaction logs, logs anomalies, and parses server errors. Decreases diagnostics time by automating system log monitoring and support ticketing triage.
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="View Project on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-mockup-side">
+                            <div class="laptop-frame">
+                                <img src="assets/sentinel-analyzer.png" alt="Sentinel Log Analyzer Mockup" class="laptop-screen-content">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Footer Section -->
+        <section id="contact" class="contact-footer-area">
+            <div class="container">
+                <!-- Two-Column Contact Row -->
+                <div class="contact-main-grid">
+                    <!-- Left: Let's Talk info -->
+                    <div class="contact-left-info" id="contact-info-panel">
+                        <span class="contact-small-tag">— GET IN TOUCH</span>
+                        <h2 class="contact-big-title">LET'S<br><span class="gradient-talk">TALK</span></h2>
+                        <p class="contact-body-text">
+                            Got a project, collab, or opportunity? I'm available — reach out and let's build something real.
+                        </p>
+                    </div>
+
+                    <!-- Right: Web3Forms Card -->
+                    <div class="contact-right-form" id="contact-form-panel">
+                        <div class="form-card">
+                            <form action="https://api.web3forms.com/submit" method="POST" id="contact-web3form">
+                                <!-- Web3Forms access key (Get your free key at https://web3forms.com and paste it in value="" below) -->
+                                <input type="hidden" name="access_key" value="c6a26ce3-04b2-4212-b75c-39d5de431626">
+                                <!-- Web3Forms subject line -->
+                                <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                                <!-- Anti-spam honey pot -->
+                                <input type="checkbox" name="botcheck" class="hidden-botcheck" style="display: none;">
+
+                                <span class="form-small-tag">WEB3FORMS</span>
+                                <h3 class="form-title">SEND A MESSAGE</h3>
+
+                                <div class="form-row-grid">
+                                    <div class="form-group">
+                                        <label for="form-name">YOUR NAME</label>
+                                        <input type="text" name="name" id="form-name" placeholder="Your Name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="form-email">YOUR EMAIL</label>
+                                        <input type="email" name="email" id="form-email" placeholder="you@example.com" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group" style="margin-top: 1.5rem;">
+                                    <label for="form-message">MESSAGE</label>
+                                    <textarea name="message" id="form-message" placeholder="Tell me about your project..." required></textarea>
+                                </div>
+
+                                <button type="submit" class="form-submit-btn">SEND MESSAGE</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom: Social Links Cards Row -->
+                <div class="contact-cards-row" id="contact-cards-panel">
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/919429895554" target="_blank" rel="noopener noreferrer" class="social-card whatsapp-card">
+                        <div class="social-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-whatsapp"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </div>
+                        <span class="social-card-tag">WHATSAPP</span>
+                        <span class="social-card-val">+91 94298 95554</span>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/pushprajgohil" target="_blank" rel="noopener noreferrer" class="social-card github-card">
+                        <div class="social-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.2 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </div>
+                        <span class="social-card-tag">GITHUB</span>
+                        <span class="social-card-val">pushprajgohil</span>
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/pushprajsinh-gohil-142478345" target="_blank" rel="noopener noreferrer" class="social-card linkedin-card">
+                        <div class="social-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </div>
+                        <span class="social-card-tag">LINKEDIN</span>
+                        <span class="social-card-val">pushprajsinh-gohil</span>
+                    </a>
+                </div>
+
+                <!-- Footer copy -->
+                <footer>
+                    <span class="footer-copy">&copy; 2026 Pushprajsinh Gohil. All rights reserved.</span>
+                    <div class="footer-nav">
+                        <a href="#home" class="footer-nav-link">Home</a>
+                        <a href="#skills" class="footer-nav-link">Skills</a>
+                        <a href="#internships" class="footer-nav-link">Internships</a>
+                        <a href="#experience" class="footer-nav-link">Experience</a>
+                    </div>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- Experience Details Modal -->
+    <div id="details-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close" aria-label="Close details modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body-content">
+                <div class="modal-header-info">
+                    <span class="modal-badge" id="modal-badge-tag">Apprentice</span>
+                    <h3 class="modal-heading" id="modal-title-text">Experience Detail</h3>
+                    <span class="modal-subtitle" id="modal-subtitle-text">Organization & Date</span>
+                </div>
+                <div class="modal-details-scroll">
+                    <div class="modal-section-block">
+                        <h4>Key Accomplishments & Tasks</h4>
+                        <ul class="modal-bullet-list" id="modal-tasks-list">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                    <div class="modal-section-block">
+                        <h4>Skills & Competencies Gained</h4>
+                        <div class="modal-skills-pills" id="modal-skills-pills">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll back to top">
+        <svg class="progress-circle" width="44" height="44" viewBox="0 0 44 44">
+            <circle class="progress-bg" cx="22" cy="22" r="18" fill="none" stroke-width="3" />
+            <circle class="progress-bar" cx="22" cy="22" r="18" fill="none" stroke-width="3" />
+        </svg>
+        <span class="arrow-up-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px;"><path d="m18 15-6-6-6 6"/></svg>
+        </span>
+    </button>
+
+    <!-- GSAP core library & ScrollTrigger plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Core Application Logic -->
+    <script src="script.js?v=1.7"></script>
+</body>
+</html>
